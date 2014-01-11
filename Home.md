@@ -1,1 +1,1 @@
-Welcome to the Teapotnet wiki!
+See [http://teapotnet.org/wiki/](http://teapotnet.org/wiki/)
